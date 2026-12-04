@@ -1,0 +1,82 @@
+[
+  {
+    "path": "00_Getting_Started.ipynb",
+    "title": "Welcome to AI Playground",
+    "gpu": false
+  },
+  {
+    "path": "01_SEE/01_Object_Detection.ipynb",
+    "title": "Object detection",
+    "gpu": false
+  },
+  {
+    "path": "01_SEE/02_Image_Segmentation.ipynb",
+    "title": "Image segmentation",
+    "gpu": false
+  },
+  {
+    "path": "01_SEE/03_Depth_Estimation.ipynb",
+    "title": "Depth from one photograph",
+    "gpu": false
+  },
+  {
+    "path": "02_THINK/01_Mini_ChatGPT.ipynb",
+    "title": "Your small language model",
+    "gpu": false
+  },
+  {
+    "path": "02_THINK/02_Personality_Playground.ipynb",
+    "title": "Personality playground",
+    "gpu": false
+  },
+  {
+    "path": "02_THINK/03_Temperature_Experiment.ipynb",
+    "title": "Temperature laboratory",
+    "gpu": false
+  },
+  {
+    "path": "03_CREATE/01_Image_Generation.ipynb",
+    "title": "Image generation studio",
+    "gpu": true
+  },
+  {
+    "path": "03_CREATE/02_Music_Generation.ipynb",
+    "title": "Music generation bonus",
+    "gpu": true
+  },
+  {
+    "path": "04_ACT/01_Function_Calling.ipynb",
+    "title": "Function calling foundations",
+    "gpu": false
+  },
+  {
+    "path": "04_ACT/02_Tool_Using_Agent.ipynb",
+    "title": "A real tool-using language model",
+    "gpu": false
+  },
+  {
+    "path": "04_ACT/03_School_Assistant.ipynb",
+    "title": "Customize your school assistant",
+    "gpu": false
+  },
+  {
+    "path": "05_BONUS/Handwriting_Recognition.ipynb",
+    "title": "Handwritten digit recognition",
+    "gpu": false
+  },
+  {
+    "path": "05_BONUS/Reinforcement_Learning.ipynb",
+    "title": "A learning grid-world agent",
+    "gpu": false
+  },
+  {
+    "path": "05_BONUS/Document_Chatbot.ipynb",
+    "title": "A chatbot for supplied notes",
+    "gpu": false
+  },
+  {
+    "path": "05_BONUS/Background_Removal.ipynb",
+    "title": "Background removal",
+    "gpu": false
+  }
+]

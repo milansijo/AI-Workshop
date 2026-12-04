@@ -1,0 +1,157 @@
+[
+  {
+    "path": ".gitignore",
+    "bytes": 65,
+    "sha256": "3951f46c79513cb8511cd2bfe80534552e312d722ab478ec18d3fc19c9c7625a"
+  },
+  {
+    "path": "00_Getting_Started.ipynb",
+    "bytes": 4639,
+    "sha256": "c2a49417e5be14aa252395df95cedd199936aa40c0e2c213e2d1655e31e5723a"
+  },
+  {
+    "path": "01_SEE/01_Object_Detection.ipynb",
+    "bytes": 5797,
+    "sha256": "2698244a50011c6046cadc12673dc65bcabf4588c7ff3c545c6fdbf07666a10e"
+  },
+  {
+    "path": "01_SEE/02_Image_Segmentation.ipynb",
+    "bytes": 5779,
+    "sha256": "dabf87fb4897e11f2528348ae5c49a46b3040e10536034ec752b5df512850216"
+  },
+  {
+    "path": "01_SEE/03_Depth_Estimation.ipynb",
+    "bytes": 5276,
+    "sha256": "12fbcfb7985512398b4065b687d2b0dc89e8a311d368f5c04d6b5892a8fff9b9"
+  },
+  {
+    "path": "02_THINK/01_Mini_ChatGPT.ipynb",
+    "bytes": 5394,
+    "sha256": "cbd2df1ee43f9c69d177248094b8626982200c944b4b102f31e412d43ac76cc5"
+  },
+  {
+    "path": "02_THINK/02_Personality_Playground.ipynb",
+    "bytes": 5350,
+    "sha256": "b8783ee8d9a08916333e435d4227fc5de48ccfb14b96c931f7f8133cb33d9d21"
+  },
+  {
+    "path": "02_THINK/03_Temperature_Experiment.ipynb",
+    "bytes": 6424,
+    "sha256": "2efbed0bdb1e40e48f9b10df5751a7f4daaa9e282b2be231b48576d9885c8fc1"
+  },
+  {
+    "path": "03_CREATE/01_Image_Generation.ipynb",
+    "bytes": 5799,
+    "sha256": "633e49c98144a5f300ba2e3694eee4f6067733361c4877d9440a2150c8f086b8"
+  },
+  {
+    "path": "03_CREATE/02_Music_Generation.ipynb",
+    "bytes": 5370,
+    "sha256": "a84fcb20d46d1bce09e45e9f458dd91a94b2c6d51062678a86efd6453ca86f96"
+  },
+  {
+    "path": "04_ACT/01_Function_Calling.ipynb",
+    "bytes": 6400,
+    "sha256": "931289526e684a09da7a6bb3c050158fc9f2496dfd2d2c9e80aaab689b27b434"
+  },
+  {
+    "path": "04_ACT/02_Tool_Using_Agent.ipynb",
+    "bytes": 10061,
+    "sha256": "aa1215bb67bff0cdbd5874e230f904b03bd1108e0ae3c3317ecab3b3643992e5"
+  },
+  {
+    "path": "04_ACT/03_School_Assistant.ipynb",
+    "bytes": 11281,
+    "sha256": "bab064f7f369b21a503c2fcb68eb5e79ee5b76c4c098de73506e2a95e0869825"
+  },
+  {
+    "path": "05_BONUS/Background_Removal.ipynb",
+    "bytes": 4815,
+    "sha256": "a0f3d0c1a011c6491ca33f52b9095fe9cd6c3602e8f4225dd26f1229567ab872"
+  },
+  {
+    "path": "05_BONUS/Document_Chatbot.ipynb",
+    "bytes": 8221,
+    "sha256": "630e296f5e4ee5595afaf8781b1091deca9a504d70976a356d2cbafb2a27e442"
+  },
+  {
+    "path": "05_BONUS/Handwriting_Recognition.ipynb",
+    "bytes": 5046,
+    "sha256": "2bcf3fe4f89fa3fa3efa496d0f0b41f9e18c4d20e6b2e6551c5f902ffa52ed57"
+  },
+  {
+    "path": "05_BONUS/Reinforcement_Learning.ipynb",
+    "bytes": 5542,
+    "sha256": "5ea264128eeabd4ccc2e03e6db2e0f1e644c82d07f71e47d501c78cc1022f610"
+  },
+  {
+    "path": "assets/fictional_workshop_notes.txt",
+    "bytes": 242,
+    "sha256": "bba0dcbde9bc0e9568903b2789e21f5a4a0c4195f460486ef802a780d3286c72"
+  },
+  {
+    "path": "assets/PROMPT_CARDS.md",
+    "bytes": 908,
+    "sha256": "96edff1ad58dd1a53dbb093d7fe2fc273290df461cbebb0303de6f25d4bf56cd"
+  },
+  {
+    "path": "catalog.json",
+    "bytes": 1954,
+    "sha256": "34a8f60406a49553b4b311a9ebe2602a56970b0879dcacdc254ecab6f4c8abc8"
+  },
+  {
+    "path": "COLAB_LINKS.md",
+    "bytes": 2296,
+    "sha256": "411e8edd2881fb77d66d5fb6871560e1827a46dabfff2ae9477a17954388e26d"
+  },
+  {
+    "path": "docs/INSTRUCTOR_GUIDE.md",
+    "bytes": 4398,
+    "sha256": "f3974e469ff79327331a08fca4bc0db7184104f1bf1868afa1645862ae0e17cd"
+  },
+  {
+    "path": "docs/REHEARSAL_CHECKLIST.md",
+    "bytes": 1534,
+    "sha256": "2d9d584719e43108861c7b68b01f961385e3a31870f8a79b525f7f36a8dfdac4"
+  },
+  {
+    "path": "docs/SOURCES_AND_TERMS.md",
+    "bytes": 2025,
+    "sha256": "8e7ac095ddcb8ccf74cb84768a1fcdf19a7761ffd61b8bb71880e9ea6e386f6b"
+  },
+  {
+    "path": "docs/STUDENT_WORKSHEET.md",
+    "bytes": 1568,
+    "sha256": "81dc1f0a0f4d6a9942b0f99766a0fe5191b076087881e3ca5fbdeae68d34d2c9"
+  },
+  {
+    "path": "docs/TROUBLESHOOTING.md",
+    "bytes": 2178,
+    "sha256": "51b40619494ca98a4478d431983d616c569051219fc80a7c16c960b890f97cf3"
+  },
+  {
+    "path": "docs/VALIDATION.md",
+    "bytes": 3451,
+    "sha256": "83134b032a4a77a33174bfe6c0c2c4a2fdfcfbc809b37b192a4df8a23e184182"
+  },
+  {
+    "path": "presentation/AI_Playground_IEEE_Workshop.pptx",
+    "bytes": 78935,
+    "sha256": "7b9afc367b7dc3bfc3d3a4bb7ffa9015f02d9202505ff95029b2cfd4849a0983"
+  },
+  {
+    "path": "README.md",
+    "bytes": 4514,
+    "sha256": "e3a287827188f727f282e804e1c8b0f2e28462b401ec8ac5a26c69ed375d083e"
+  },
+  {
+    "path": "scripts/configure_github.py",
+    "bytes": 1104,
+    "sha256": "b62c291de1166b9e1496590de951e7cb0c1b4c71cb6ebbbdcb09e5d14469ac59"
+  },
+  {
+    "path": "START_HERE.md",
+    "bytes": 779,
+    "sha256": "a2754b57c4dab53b15836e92fb15dcc8f12bc9abf630376d2447e6b52fa3cae8"
+  }
+]
