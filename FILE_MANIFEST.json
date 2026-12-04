@@ -60,11 +60,6 @@
     "sha256": "676121f38ae4ff4efd661526aebdfd8137673b198f8f96863ea1a3abb30d8d8c"
   },
   {
-    "path": "04_ACT/03_School_Assistant.ipynb",
-    "bytes": 10752,
-    "sha256": "756e26013b7f7d1e10192de6affb80f656a0cc14fbe1cb402135da8a5d471940"
-  },
-  {
     "path": "05_BONUS/Background_Removal.ipynb",
     "bytes": 4057,
     "sha256": "3e049786ed4085bad2f16ec9c542f50ec8ab1fc57c7c75ee4f5ba301b51e280d"
