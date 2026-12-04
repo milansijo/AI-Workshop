@@ -26,7 +26,6 @@ No saved model outputs are included. Package pins are chosen baselines, not a fr
 - 03_CREATE\02_Music_Generation.ipynb: JSON structure, cell IDs and Python syntax checked
 - 04_ACT\01_Function_Calling.ipynb: JSON structure, cell IDs and Python syntax checked
 - 04_ACT\02_Tool_Using_Agent.ipynb: JSON structure, cell IDs and Python syntax checked
-- 04_ACT\03_School_Assistant.ipynb: JSON structure, cell IDs and Python syntax checked
 - 05_BONUS\Background_Removal.ipynb: JSON structure, cell IDs and Python syntax checked
 - 05_BONUS\Document_Chatbot.ipynb: JSON structure, cell IDs and Python syntax checked
 - 05_BONUS\Handwriting_Recognition.ipynb: JSON structure, cell IDs and Python syntax checked
