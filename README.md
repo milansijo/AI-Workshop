@@ -1,65 +1,84 @@
 # AI Playground
-## See. Think. Create. Act.
-Beginner IEEE workshop for 11th–12th standard students. All 16 notebooks work independently and are editable. The classroom PC needs a browser, internet and a permitted Google account. Models run on the Colab cloud runtime. No webcam or paid API is required.
 
-## Run the notebooks
-Open the [Colab notebook catalogue](COLAB_LINKS.md) and choose an experiment. Each notebook also includes an Open in Colab badge.
+Explore computer vision, language models, generative AI and agents through hands-on experiments in Google Colab. Run a model, change its inputs and see how the output changes.
 
-## Upload a downloaded notebook
-1. Unzip this package.
-2. Visit https://colab.research.google.com and sign in.
-3. File → Upload notebook → select `00_Getting_Started.ipynb`.
-4. Run cells from the top. Open each experiment as a separate notebook.
-5. For image/music generation request a free GPU if available. Other activities provide a CPU route.
+## Get started
 
-The organizer confirmed that classroom internet and Google sign-in are available. Recheck access on the actual PCs before the event. Free GPU access is not guaranteed. Do not upgrade or enter payment details for this workshop.
+1. Choose an experiment below and click **Open in Colab**.
+2. Sign in with your Google account.
+3. Select **File > Save a copy in Drive** to keep your own editable notebook.
+4. Click **Connect**, then run the code cells from top to bottom using the play button.
+5. Change the prompts, images or settings in the experiment and run the relevant cell again.
 
-## Suggested live route
-Use getting started, object detection, mini chatbot, temperature toy chart, function calling and one real tool-using agent demonstration. Add image generation only when the instructor has rehearsed GPU access. The full collection is intentionally larger than a single session. See `docs/INSTRUCTOR_GUIDE.md` for 60- and 90-minute schedules.
+Each link opens a separate notebook. Your Drive copy and runtime belong to your account, so you can experiment independently and save your own work. Every notebook includes its own setup cells and instructions.
 
-## Full collection
-- [Welcome to AI Playground](00_Getting_Started.ipynb) — CPU route
-- [Object detection](01_SEE/01_Object_Detection.ipynb) — CPU route
-- [Image segmentation](01_SEE/02_Image_Segmentation.ipynb) — CPU route
-- [Depth from one photograph](01_SEE/03_Depth_Estimation.ipynb) — CPU route
-- [Your small language model](02_THINK/01_Mini_ChatGPT.ipynb) — CPU route
-- [Personality playground](02_THINK/02_Personality_Playground.ipynb) — CPU route
-- [Temperature laboratory](02_THINK/03_Temperature_Experiment.ipynb) — CPU route
-- [Image generation studio](03_CREATE/01_Image_Generation.ipynb) — GPU activity
-- [Music generation bonus](03_CREATE/02_Music_Generation.ipynb) — GPU activity
-- [Function calling foundations](04_ACT/01_Function_Calling.ipynb) — CPU route
-- [A real tool-using language model](04_ACT/02_Tool_Using_Agent.ipynb) — CPU route
-- [Customize your school assistant](04_ACT/03_School_Assistant.ipynb) — CPU route
-- [Handwritten digit recognition](05_BONUS/Handwriting_Recognition.ipynb) — CPU route
-- [A learning grid-world agent](05_BONUS/Reinforcement_Learning.ipynb) — CPU route
-- [A chatbot for supplied notes](05_BONUS/Document_Chatbot.ipynb) — CPU route
-- [Background removal](05_BONUS/Background_Removal.ipynb) — CPU route
+You need a browser, internet access and a Google account. Python and the AI models run in the Colab runtime. No programming experience is required to follow the experiments.
 
-## Supporting files
-- `docs/INSTRUCTOR_GUIDE.md`: delivery plan and teaching notes
-- `docs/STUDENT_WORKSHEET.md`: activities and exit questions
-- `docs/TROUBLESHOOTING.md`: runtime, download and memory fixes
-- `docs/REHEARSAL_CHECKLIST.md`: fresh-runtime checks before teaching
-- `docs/SOURCES_AND_TERMS.md`: model and asset sources
-- `docs/VALIDATION.md`: actual checks and remaining execution limits
-- `scripts/configure_github.py`: generate valid Colab links after you provide a real repository
+## Choose an experiment
 
-## Repository
-https://github.com/milansijo/AI-Workshop
+### Start here
 
-[Open all notebook links](COLAB_LINKS.md). Full Colab model execution remains pending.
+| Experiment | What you will try | Runtime | Notebook |
+|---|---|---|---|
+| Welcome to AI Playground | Learn to run cells and use notebook forms. | CPU or GPU | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/00_Getting_Started.ipynb) |
 
-## Honest results
-This package contains executable experiments, not prefilled model answers. Model notebooks require an instructor rehearsal in fresh Colab runtimes. No inference result or timing is claimed unless recorded in `docs/VALIDATION.md`. A JSON proposal that fails validation is displayed as a failure, not replaced with a simulated success.
+### SEE
 
-Original workshop code and text: prepared for this workshop. Third-party packages, model weights, datasets and sample images retain their own licences and terms. Read the source links before redistribution or other uses. No claim of official IEEE endorsement is made.
+| Experiment | What you will try | Runtime | Notebook |
+|---|---|---|---|
+| Object detection | Find objects and draw boxes around them. | CPU or GPU | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/01_SEE/01_Object_Detection.ipynb) |
+| Image segmentation | Highlight the pixels belonging to each object. | CPU or GPU | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/01_SEE/02_Image_Segmentation.ipynb) |
+| Depth from one photograph | Estimate which parts of a photo are nearer or farther. | CPU or GPU | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/01_SEE/03_Depth_Estimation.ipynb) |
 
-## Folder organization
-- `deliverables/`: complete workshop ZIP and a PowerPoint copy
-- `presentation/`: PowerPoint for teaching
-- `docs/`: guides, worksheet and validation notes
-- `assets/`: sample notes and prompt cards
-- `scripts/`: GitHub link configuration
-- `_development/`: build scripts, checks, renders and transfer helpers
+### THINK
 
-All workshop files are contained in this AI Playground folder. The distributable ZIP includes teaching materials; development files stay in `_development/`.
+| Experiment | What you will try | Runtime | Notebook |
+|---|---|---|---|
+| Your small language model | Ask questions using a small language model. | CPU or GPU | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/02_THINK/01_Mini_ChatGPT.ipynb) |
+| Personality playground | Change the assistant's tone using system prompts. | CPU or GPU | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/02_THINK/02_Personality_Playground.ipynb) |
+| Temperature laboratory | Explore how temperature affects generated text. | CPU or GPU | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/02_THINK/03_Temperature_Experiment.ipynb) |
+
+### CREATE
+
+| Experiment | What you will try | Runtime | Notebook |
+|---|---|---|---|
+| Image generation studio | Generate images from text prompts. | GPU | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/03_CREATE/01_Image_Generation.ipynb) |
+| Music generation bonus | Generate a short instrumental audio clip. | GPU | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/03_CREATE/02_Music_Generation.ipynb) |
+
+### ACT
+
+| Experiment | What you will try | Runtime | Notebook |
+|---|---|---|---|
+| Function calling foundations | Call Python tools using structured arguments. | CPU or GPU | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/04_ACT/01_Function_Calling.ipynb) |
+| A real tool-using language model | Let a language model propose a tool call. | CPU or GPU | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/04_ACT/02_Tool_Using_Agent.ipynb) |
+| Customize an assistant | Customize the data available to an assistant. | CPU or GPU | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/04_ACT/03_School_Assistant.ipynb) |
+
+### More experiments
+
+| Experiment | What you will try | Runtime | Notebook |
+|---|---|---|---|
+| Handwritten digit recognition | Train a classifier to recognize handwritten digits. | CPU or GPU | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/05_BONUS/Handwriting_Recognition.ipynb) |
+| A learning grid-world agent | Train an agent to reach a goal in a grid. | CPU or GPU | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/05_BONUS/Reinforcement_Learning.ipynb) |
+| A chatbot for supplied notes | Search supplied notes and generate an answer from passages. | CPU or GPU | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/05_BONUS/Document_Chatbot.ipynb) |
+| Background removal | Create a transparent cutout from an image. | CPU or GPU | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/05_BONUS/Background_Removal.ipynb) |
+
+## Runtime tips
+
+For image and music generation, select **Runtime > Change runtime type > T4 GPU** if Colab offers it. Free GPU availability varies. You can continue with the CPU activities when a GPU is unavailable. These experiments use free runtimes and require no paid API key.
+
+Run one model notebook at a time. If the runtime runs out of memory, disconnect and delete it, then reconnect and run the notebook from the top.
+
+## Try your own ideas
+
+Change one setting at a time and compare the results. Keep a note of your input, the setting you changed and what happened. Check factual answers and look for cases where the model makes a mistake.
+
+Download generated images, audio and other files before disconnecting. To keep notebook outputs, save your Drive copy after running the experiment.
+
+## Resources
+
+- [Experiment worksheet](docs/STUDENT_WORKSHEET.md)
+- [Prompt ideas](assets/PROMPT_CARDS.md)
+- [Sample text for the document chatbot](assets/fictional_workshop_notes.txt)
+- [Troubleshooting](docs/TROUBLESHOOTING.md)
+- [Workshop slides](presentation/AI_Playground_IEEE_Workshop.pptx)
+- [Model and dataset sources](docs/SOURCES_AND_TERMS.md)

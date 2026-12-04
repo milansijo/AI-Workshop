@@ -1,13 +1,9 @@
-# Start here
+# Start exploring
 
-1. Open https://colab.research.google.com in your browser and sign in.
-2. Select File → Upload notebook.
-3. Upload `00_Getting_Started.ipynb` from this folder.
-4. Run the first form and change your name.
-5. Follow the live route in `docs/INSTRUCTOR_GUIDE.md`.
+Open the [experiment list](README.md#choose-an-experiment) and click **Open in Colab** beside an activity.
 
-All 16 experiments are independent `.ipynb` files. Choose one and upload it the same way. You do not need GitHub yet.
+Sign in, select **File > Save a copy in Drive**, connect to a runtime and run the cells from the top. Your copy gives you a place to change inputs and keep your results independently.
 
-The PowerPoint is in `presentation/AI_Playground_IEEE_Workshop.pptx`. Its speaker notes include teaching prompts and source links.
+Begin with **Welcome to AI Playground** if this is your first time using Colab. Each experiment includes its own setup and instructions.
 
-The notebook collection has passed static checks and selected local logic checks. Pretrained model inference and fresh Colab execution still require rehearsal. Read `docs/VALIDATION.md` and `docs/REHEARSAL_CHECKLIST.md` before the event.
+Use the [troubleshooting guide](docs/TROUBLESHOOTING.md) if you get stuck.

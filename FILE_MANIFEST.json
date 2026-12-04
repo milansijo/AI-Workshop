@@ -101,8 +101,8 @@
   },
   {
     "path": "COLAB_LINKS.md",
-    "bytes": 2296,
-    "sha256": "411e8edd2881fb77d66d5fb6871560e1827a46dabfff2ae9477a17954388e26d"
+    "bytes": 2416,
+    "sha256": "199e7a2baea6331b0aeedd549172719d483bb8b8566b0ac3132ea68236375f6d"
   },
   {
     "path": "docs/INSTRUCTOR_GUIDE.md",
@@ -141,8 +141,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 4514,
-    "sha256": "e3a287827188f727f282e804e1c8b0f2e28462b401ec8ac5a26c69ed375d083e"
+    "bytes": 7169,
+    "sha256": "df409220b8de77cdff3b459f4e509e906df255fcb98a0476961d67e1186761ad"
   },
   {
     "path": "scripts/configure_github.py",
@@ -151,7 +151,7 @@
   },
   {
     "path": "START_HERE.md",
-    "bytes": 779,
-    "sha256": "a2754b57c4dab53b15836e92fb15dcc8f12bc9abf630376d2447e6b52fa3cae8"
+    "bytes": 534,
+    "sha256": "b6e66d0b3c6e07e4bcfa6951b7918f44df1ca3a20b780631f4596f208342af32"
   }
 ]

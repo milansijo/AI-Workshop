@@ -1,5 +1,6 @@
-# Open in Colab
-Choose an experiment and run its cells from the top.
+# Experiment notebooks
+
+Open any activity below in Colab. Sign in and choose **File > Save a copy in Drive** to keep your own editable version. Each notebook includes its own setup cells.
 
 - [Welcome to AI Playground](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/00_Getting_Started.ipynb)
 - [Object detection](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/01_SEE/01_Object_Detection.ipynb)
