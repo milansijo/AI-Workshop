@@ -1,6 +1,6 @@
 # Instructor guide
 ## Audience and setup
-11th–12th students with beginner coding knowledge. Students have basic PCs. Use English notebook instructions and explain terms aloud. Students can work in pairs if bandwidth or accounts are limited. The organizer confirmed internet and Google sign-in access on the classroom PCs. Recheck access during rehearsal.
+Participants with beginner coding knowledge. Students have basic PCs. Use English notebook instructions and explain terms aloud. Students can work in pairs if bandwidth or accounts are limited. The organizer confirmed internet and Google sign-in access on the classroom PCs. Recheck access during rehearsal.
 
 The files contain 16 activities. Teach a selected route, then distribute the entire collection. Do not ask beginners to copy long code. They run setup, edit a form and observe the result.
 

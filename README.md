@@ -64,7 +64,7 @@ You need a browser, internet access and a Google account. Python and the AI mode
 
 ## Runtime tips
 
-For image and music generation, select **Runtime > Change runtime type > T4 GPU** if Colab offers it. Free GPU availability varies. You can continue with the CPU activities when a GPU is unavailable. These experiments use free runtimes and require no paid API key.
+For image and music generation, select **Runtime > Change runtime type > T4 GPU** if Colab offers it. Free GPU availability varies. You can continue with the CPU activities when a GPU is unavailable.
 
 Run one model notebook at a time. If the runtime runs out of memory, disconnect and delete it, then reconnect and run the notebook from the top.
 

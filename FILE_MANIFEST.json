@@ -6,83 +6,83 @@
   },
   {
     "path": "00_Getting_Started.ipynb",
-    "bytes": 4639,
-    "sha256": "c2a49417e5be14aa252395df95cedd199936aa40c0e2c213e2d1655e31e5723a"
+    "bytes": 3893,
+    "sha256": "93a1595bcdbeb7bed914aa17c53da3f108803daedc32d6a58b2a01cea8c9b78b"
   },
   {
     "path": "01_SEE/01_Object_Detection.ipynb",
-    "bytes": 5797,
-    "sha256": "2698244a50011c6046cadc12673dc65bcabf4588c7ff3c545c6fdbf07666a10e"
+    "bytes": 5031,
+    "sha256": "ad8512dd3dbe599c234688ab61faa7dae2cabb5d130791247a7ae5392c41ba8f"
   },
   {
     "path": "01_SEE/02_Image_Segmentation.ipynb",
-    "bytes": 5779,
-    "sha256": "dabf87fb4897e11f2528348ae5c49a46b3040e10536034ec752b5df512850216"
+    "bytes": 5013,
+    "sha256": "43ee162e389689361fd02114e04430e23c0351647239e6c143e0590365203bb4"
   },
   {
     "path": "01_SEE/03_Depth_Estimation.ipynb",
-    "bytes": 5276,
-    "sha256": "12fbcfb7985512398b4065b687d2b0dc89e8a311d368f5c04d6b5892a8fff9b9"
+    "bytes": 4505,
+    "sha256": "387094d9dea51bee9812160c7d2635037f9d6d08f5bd917e4caec9fbabdbaaa7"
   },
   {
     "path": "02_THINK/01_Mini_ChatGPT.ipynb",
-    "bytes": 5394,
-    "sha256": "cbd2df1ee43f9c69d177248094b8626982200c944b4b102f31e412d43ac76cc5"
+    "bytes": 4618,
+    "sha256": "8f06a115f9e6cd04194efb2090f3c4d0d55d60f2cee8197ea781d31c0e3b76d2"
   },
   {
     "path": "02_THINK/02_Personality_Playground.ipynb",
-    "bytes": 5350,
-    "sha256": "b8783ee8d9a08916333e435d4227fc5de48ccfb14b96c931f7f8133cb33d9d21"
+    "bytes": 4565,
+    "sha256": "215743fdaa05396d9138749b9ce972cf8bb1422125fb4b77808e1c4731b03cb6"
   },
   {
     "path": "02_THINK/03_Temperature_Experiment.ipynb",
-    "bytes": 6424,
-    "sha256": "2efbed0bdb1e40e48f9b10df5751a7f4daaa9e282b2be231b48576d9885c8fc1"
+    "bytes": 5685,
+    "sha256": "9ba67a04008644ef71b389392c6420300d3d65c261c3c9decce63124b3801046"
   },
   {
     "path": "03_CREATE/01_Image_Generation.ipynb",
-    "bytes": 5799,
-    "sha256": "633e49c98144a5f300ba2e3694eee4f6067733361c4877d9440a2150c8f086b8"
+    "bytes": 4977,
+    "sha256": "054e3faea0255e34f6db30ae683f3e97f4347c3769e15758e4a09ed74ee167e4"
   },
   {
     "path": "03_CREATE/02_Music_Generation.ipynb",
-    "bytes": 5370,
-    "sha256": "a84fcb20d46d1bce09e45e9f458dd91a94b2c6d51062678a86efd6453ca86f96"
+    "bytes": 4601,
+    "sha256": "1d5c4e47eb50648de208e48ae30b7e57f0e0065e1bb7a5eaad43051cf2cff4f8"
   },
   {
     "path": "04_ACT/01_Function_Calling.ipynb",
-    "bytes": 6400,
-    "sha256": "931289526e684a09da7a6bb3c050158fc9f2496dfd2d2c9e80aaab689b27b434"
+    "bytes": 5915,
+    "sha256": "bd24e916674c12304af514f7e786697d9956e78d027ab381b1f5d036c1842b4d"
   },
   {
     "path": "04_ACT/02_Tool_Using_Agent.ipynb",
-    "bytes": 10061,
-    "sha256": "aa1215bb67bff0cdbd5874e230f904b03bd1108e0ae3c3317ecab3b3643992e5"
+    "bytes": 9537,
+    "sha256": "676121f38ae4ff4efd661526aebdfd8137673b198f8f96863ea1a3abb30d8d8c"
   },
   {
     "path": "04_ACT/03_School_Assistant.ipynb",
-    "bytes": 11281,
-    "sha256": "bab064f7f369b21a503c2fcb68eb5e79ee5b76c4c098de73506e2a95e0869825"
+    "bytes": 10752,
+    "sha256": "756e26013b7f7d1e10192de6affb80f656a0cc14fbe1cb402135da8a5d471940"
   },
   {
     "path": "05_BONUS/Background_Removal.ipynb",
-    "bytes": 4815,
-    "sha256": "a0f3d0c1a011c6491ca33f52b9095fe9cd6c3602e8f4225dd26f1229567ab872"
+    "bytes": 4057,
+    "sha256": "3e049786ed4085bad2f16ec9c542f50ec8ab1fc57c7c75ee4f5ba301b51e280d"
   },
   {
     "path": "05_BONUS/Document_Chatbot.ipynb",
-    "bytes": 8221,
-    "sha256": "630e296f5e4ee5595afaf8781b1091deca9a504d70976a356d2cbafb2a27e442"
+    "bytes": 7479,
+    "sha256": "537895f498bfa41385873da4193e1d4f3e5ffdf7cb3d6acfebc0cee3bccedfb7"
   },
   {
     "path": "05_BONUS/Handwriting_Recognition.ipynb",
-    "bytes": 5046,
-    "sha256": "2bcf3fe4f89fa3fa3efa496d0f0b41f9e18c4d20e6b2e6551c5f902ffa52ed57"
+    "bytes": 4325,
+    "sha256": "f2d69a9b8c8910b5b72fed331ea0f8819040939455930afe977bdd904dd60d1c"
   },
   {
     "path": "05_BONUS/Reinforcement_Learning.ipynb",
-    "bytes": 5542,
-    "sha256": "5ea264128eeabd4ccc2e03e6db2e0f1e644c82d07f71e47d501c78cc1022f610"
+    "bytes": 5166,
+    "sha256": "61c102b33b76c98c9d57c67c8575e41b06ce8c3263ecf81298d1201dcacbeec3"
   },
   {
     "path": "assets/fictional_workshop_notes.txt",
@@ -91,8 +91,8 @@
   },
   {
     "path": "assets/PROMPT_CARDS.md",
-    "bytes": 908,
-    "sha256": "96edff1ad58dd1a53dbb093d7fe2fc273290df461cbebb0303de6f25d4bf56cd"
+    "bytes": 904,
+    "sha256": "0d2d4c33715e31a0b14668e97712ee8cc5460dcba0dca1c934dfcb7df4467de6"
   },
   {
     "path": "catalog.json",
@@ -106,8 +106,8 @@
   },
   {
     "path": "docs/INSTRUCTOR_GUIDE.md",
-    "bytes": 4398,
-    "sha256": "f3974e469ff79327331a08fca4bc0db7184104f1bf1868afa1645862ae0e17cd"
+    "bytes": 4390,
+    "sha256": "ec3fe1e37d3a7732b3cbb95f992de6c82904da700459f839a77535d73ba7e555"
   },
   {
     "path": "docs/REHEARSAL_CHECKLIST.md",
@@ -141,8 +141,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 7169,
-    "sha256": "df409220b8de77cdff3b459f4e509e906df255fcb98a0476961d67e1186761ad"
+    "bytes": 7104,
+    "sha256": "751be4c2cd6a706efb19f7ebbe32da19d26e059b6ce19cd2c91c2f6b1009c027"
   },
   {
     "path": "scripts/configure_github.py",

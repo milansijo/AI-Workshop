@@ -1,4 +1,4 @@
-# Classroom prompt cards
+# Experiment prompts
 
 ## SEE
 Predict which objects appear in the sample street image. Compare confidence 0.3 with 0.8. Find a missed object.
