@@ -55,11 +55,6 @@
     "gpu": false
   },
   {
-    "path": "04_ACT/03_School_Assistant.ipynb",
-    "title": "Customize your school assistant",
-    "gpu": false
-  },
-  {
     "path": "05_BONUS/Handwriting_Recognition.ipynb",
     "title": "Handwritten digit recognition",
     "gpu": false
