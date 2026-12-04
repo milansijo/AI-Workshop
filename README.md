@@ -51,7 +51,6 @@ You need a browser, internet access and a Google account. Python and the AI mode
 |---|---|---|---|
 | Calculator functions | Choose add, subtract, multiply or divide using a structured call. | CPU | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/04_ACT/01_Function_Calling.ipynb) |
 | AI chooses a calculator function | Ask an arithmetic question and inspect the function chosen by the AI. | CPU or GPU | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/04_ACT/02_Tool_Using_Agent.ipynb) |
-| Calculator practice | Compare the functions and inputs chosen for different questions. | CPU or GPU | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/04_ACT/03_School_Assistant.ipynb) |
 
 ### More experiments
 
