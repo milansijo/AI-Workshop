@@ -13,7 +13,6 @@ Open any activity below in Colab. Sign in and choose **File > Save a copy in Dri
 - [Music generation bonus](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/03_CREATE/02_Music_Generation.ipynb)
 - [Function calling foundations](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/04_ACT/01_Function_Calling.ipynb)
 - [A real tool-using language model](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/04_ACT/02_Tool_Using_Agent.ipynb)
-- [Customize your school assistant](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/04_ACT/03_School_Assistant.ipynb)
 - [Handwritten digit recognition](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/05_BONUS/Handwriting_Recognition.ipynb)
 - [A learning grid-world agent](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/05_BONUS/Reinforcement_Learning.ipynb)
 - [A chatbot for supplied notes](https://colab.research.google.com/github/milansijo/AI-Workshop/blob/main/05_BONUS/Document_Chatbot.ipynb)
